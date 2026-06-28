@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>团建旅游目的地</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <style>
+    body { background: #F5F3EF; }
+    .home-hero {
+      max-width: 1200px; margin: 32px auto 8px; padding: 0 16px;
+      text-align: center;
+    }
+    .home-hero h1 { font-size: clamp(28px, 5vw, 40px); margin-bottom: 8px; }
+    .home-hero p { color: var(--color-text-secondary); }
+    .city-grid {
+      max-width: 1200px; margin: 24px auto 48px; padding: 0 16px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .city-card {
+      display: block; text-decoration: none; color: inherit;
+      background: var(--color-surface); border-radius: var(--radius-lg);
+      overflow: hidden; border: 1px solid var(--color-border-light);
+      box-shadow: var(--shadow-sm); transition: transform .2s, box-shadow .2s;
+    }
+    .city-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .city-cover {
+      height: 180px; overflow: hidden; background: var(--card-accent-bg);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .city-cover img { width: 100%; height: 100%; object-fit: cover; }
+    .city-initial { font-size: 48px; font-weight: 700; color: var(--card-accent); opacity: .5; }
+    .city-body { padding: 20px; }
+    .city-body h2 { font-size: 22px; margin-bottom: 6px; color: var(--card-accent); }
+    .city-body p { font-size: 14px; color: var(--color-text-secondary); margin-bottom: 12px; line-height: 1.6; }
+    .city-meta { font-size: 12px; color: var(--color-text-caption); margin-bottom: 12px; }
+    .city-cta { font-size: 14px; font-weight: 600; color: var(--card-accent); }
+  </style>
+</head>
+<body>
+  <div class="home-hero">
+    <h1>团建旅游目的地</h1>
+    <p>点击城市卡片，查看对应团建攻略（美食 · 景点 · 实用信息）</p>
+  </div>
+  <div class="city-grid">
+    <a class="city-card" href="./chaoshan/index.html" style="--card-accent:#D4521A;--card-accent-bg:#FAE8DE">
+      <div class="city-cover"><img src="./chaoshan/images/web/image1.jpg" alt="潮汕" loading="lazy" />
+      </div>
+      <div class="city-body">
+        <h2>潮汕</h2>
+        <p>古城烟火 · 舌尖盛宴 · 海岛浪漫</p>
+        <div class="city-meta">3天2晚 · 高铁 / 打车包车 · 16 道美食 · 6 个景点</div>
+        <span class="city-cta">查看攻略 →</span>
+      </div>
+    </a>
+    <a class="city-card" href="./jiaxing/index.html" style="--card-accent:#2E7D4F;--card-accent-bg:#E3F2E8">
+      <div class="city-cover"><img src="./jiaxing/images/web/image1.jpg" alt="嘉兴" loading="lazy" />
+      </div>
+      <div class="city-body">
+        <h2>嘉兴</h2>
+        <p>江南水乡 · 粽香月河 · 古镇夜景</p>
+        <div class="city-meta">3天2晚 · 高铁（沪杭 1h） · 10 道美食 · 5 个景点</div>
+        <span class="city-cta">查看攻略 →</span>
+      </div>
+    </a>
+    <a class="city-card" href="./qingdao/index.html" style="--card-accent:#1565C0;--card-accent-bg:#E3EEF8">
+      <div class="city-cover"><img src="./qingdao/images/web/image1.jpg" alt="青岛" loading="lazy" />
+      </div>
+      <div class="city-body">
+        <h2>青岛</h2>
+        <p>红瓦绿树 · 碧海蓝天 · 啤酒海鲜</p>
+        <div class="city-meta">3天2晚 · 飞机 / 高铁 · 9 道美食 · 5 个景点</div>
+        <span class="city-cta">查看攻略 →</span>
+      </div>
+    </a>
+    <a class="city-card" href="./xiamen/index.html" style="--card-accent:#00838F;--card-accent-bg:#E0F4F5">
+      <div class="city-cover"><img src="./xiamen/images/web/image1.jpg" alt="厦门" loading="lazy" />
+      </div>
+      <div class="city-body">
+        <h2>厦门</h2>
+        <p>鼓浪屿 · 环岛路 · 闽南味道</p>
+        <div class="city-meta">3天2晚 · 高铁 / 飞机 · 36 道美食 · 6 个景点</div>
+        <span class="city-cta">查看攻略 →</span>
+      </div>
+    </a>
+    <a class="city-card" href="./suzhou/index.html" style="--card-accent:#6B4C8A;--card-accent-bg:#EDE8F2">
+      <div class="city-cover"><img src="./suzhou/images/web/image1.jpg" alt="苏州" loading="lazy" />
+      </div>
+      <div class="city-body">
+        <h2>苏州</h2>
+        <p>园林之城 · 姑苏味道 · 水乡慢活</p>
+        <div class="city-meta">3天2晚 · 高铁（苏州站） · 10 道美食 · 5 个景点</div>
+        <span class="city-cta">查看攻略 →</span>
+      </div>
+    </a>
+    <a class="city-card" href="./zhangjiajie/index.html" style="--card-accent:#2D6A4F;--card-accent-bg:#E2F0E8">
+      <div class="city-cover"><img src="./zhangjiajie/images/web/image1.jpg" alt="张家界" loading="lazy" />
+      </div>
+      <div class="city-body">
+        <h2>张家界</h2>
+        <p>阿凡达秘境 · 天门奇景 · 湘西风味</p>
+        <div class="city-meta">3天2晚 · 高铁 · 9 道美食 · 3 个景点</div>
+        <span class="city-cta">查看攻略 →</span>
+      </div>
+    </a>
+    <a class="city-card" href="https://www.adoracruises.com/route?id=1241&date=2026-07-06&cruiseId=1618&update=1782661189326" style="--card-accent:#0F6A8A;--card-accent-bg:#DDEFF7">
+      <div class="city-cover" style="background: linear-gradient(135deg, #7fd3ff 0%, #0f6a8a 100%); position: relative;">
+        <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; text-align:center; padding:16px;">
+          <div style="font-size:18px; font-weight:700; letter-spacing:2px; margin-bottom:8px;">7月精选航线</div>
+          <div style="font-size:14px; opacity:.95; line-height:1.6;">爱达魔都号<br />上海出发 · 济州 / 釜山 / 丽水</div>
+        </div>
+      </div>
+      <div class="city-body">
+        <h2>邮轮旅行</h2>
+        <p>上海母港出发 · 济州 / 釜山 / 丽水等航线可选</p>
+        <div class="city-meta">2026/07/06 · 4晚5天 · 爱达魔都号</div>
+        <span class="city-cta">查看航线 →</span>
+      </div>
+    </a></div>
+  <footer class="footer">内容均来自团建方案 Word 文档 · 2026</footer>
+</body>
+</html>
