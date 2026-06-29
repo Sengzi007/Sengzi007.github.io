@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>云南团建攻略</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <style>
+    :root {
+      --color-bg: #F7F3FF;
+      --color-accent: #7B3FF2;
+      --color-accent-bg: #F0E8FF;
+      --hero-accent: #7B3FF2;
+    }
+    body { background: #F7F3FF; }
+    .hero-card { background-image: linear-gradient(135deg, rgba(123,63,242,.16), rgba(255,255,255,.5)); }
+    .city-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .mini-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(123,63,242,.14);
+      box-shadow: 0 10px 24px rgba(123,63,242,.08);
+    }
+    .mini-cover {
+      height: 150px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #C8A6FF, #7B3FF2);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px;
+      font-weight: 700;
+      font-size: 24px;
+    }
+    .mini-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .mini-body { padding: 16px; }
+    .mini-body h3 { margin-bottom: 8px; color: #5A21C6; }
+    .mini-body p { color: var(--color-text-secondary); font-size: 14px; line-height: 1.6; }
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .plan-card {
+      background: #fff;
+      border: 1px solid rgba(123,63,242,.14);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 10px 24px rgba(123,63,242,.08);
+    }
+    .plan-card h3 { color: #5A21C6; margin-bottom: 10px; }
+    .plan-card p { color: var(--color-text-secondary); line-height: 1.8; white-space: pre-line; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">← 团建目的地</a>
+      <a class="nav-link" href="#cities">5 城卡片</a>
+      <a class="nav-link" href="#plans">3 套方案</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-card">
+      <div class="hero-overlay" style="background: linear-gradient(135deg, rgba(123,63,242,.78) 0%, rgba(123,63,242,.5) 45%, rgba(0,0,0,.45) 100%);"></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">云南团建 · 文档整理版</div>
+        <h1>云南</h1>
+        <p class="hero-desc">昆明 · 大理 · 丽江 · 香格里拉 · 西双版纳</p>
+        <div class="hero-stats">
+          <div class="hero-stat"><span class="stat-label">城市数量</span><span class="stat-value">5 个</span></div>
+          <div class="hero-stat"><span class="stat-label">内容结构</span><span class="stat-value">吃喝 + 玩法</span></div>
+          <div class="hero-stat"><span class="stat-label">方案信息</span><span class="stat-value">3 套 + 交通费</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="cities" class="section">
+      <div class="section-header">
+        <h2>5 个城市</h2>
+        <p>点击进入城市详情页</p>
+      </div>
+      <div class="city-list">
+        <a class="mini-card" href="./kunming/index.html">
+          <div class="mini-cover"><img src="./images/web/image1.png" alt="昆明" loading="lazy" /></div>
+          <div class="mini-body">
+            <h3>昆明</h3>
+            <p>过桥米线、豆花米线、老街和滇池，适合第一站落地。</p>
+          </div>
+        </a>
+        <a class="mini-card" href="./dali/index.html">
+          <div class="mini-cover"><img src="./images/web/image2.png" alt="大理" loading="lazy" /></div>
+          <div class="mini-body">
+            <h3>大理</h3>
+            <p>乳扇、凉鸡米线、洱海与苍山，适合慢节奏团建。</p>
+          </div>
+        </a>
+        <a class="mini-card" href="./lijiang/index.html">
+          <div class="mini-cover"><img src="./images/web/image3.png" alt="丽江" loading="lazy" /></div>
+          <div class="mini-body">
+            <h3>丽江</h3>
+            <p>鸡豆凉粉、纳西粑粑、古城和玉龙雪山，拍照出片。</p>
+          </div>
+        </a>
+        <a class="mini-card" href="./xianggelila/index.html">
+          <div class="mini-cover"><img src="./images/web/image4.png" alt="香格里拉" loading="lazy" /></div>
+          <div class="mini-body">
+            <h3>香格里拉</h3>
+            <p>酥油茶、牦牛火锅、松赞林寺和纳帕海，高原感强。</p>
+          </div>
+        </a>
+        <a class="mini-card" href="./xishuangbanna/index.html">
+          <div class="mini-cover"><img src="./images/web/image5.png" alt="西双版纳" loading="lazy" /></div>
+          <div class="mini-body">
+            <h3>西双版纳</h3>
+            <p>舂鸡脚、香茅草烤鱼、热带水果和夜市，美食很丰富。</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="plans" class="section">
+      <div class="section-header">
+        <h2>3 个方案</h2>
+        <p>已补充交通费用</p>
+      </div>
+      <div class="plan-grid">
+        <div class="plan-card">
+          <h3>方案一：大理 + 丽江休闲线</h3>
+          <p>适合第一次去云南的轻松玩法，重点看洱海、古城、雪山。
+
+交通费用：
+- 杭州 → 昆明：约 1600 元左右往返机票
+- 昆明 → 大理：145 元左右（约 2 小时）
+- 大理 → 丽江：64–72 元（约 2.5 小时）
+- 返程机票按出发地另算</p>
+        </div>
+        <div class="plan-card">
+          <h3>方案二：昆明 + 大理经典线</h3>
+          <p>适合时间紧、但想兼顾城市与湖景的人。
+
+交通费用：
+- 杭州 → 昆明：约 1600 元左右往返机票
+- 昆明 → 大理：145 元左右（约 2 小时）
+- 大理市内打车/包车：按实际分摊</p>
+        </div>
+        <div class="plan-card">
+          <h3>方案三：昆明 + 大理 + 丽江紧凑线</h3>
+          <p>适合时间比较充足、想把经典三城一次走完的团队。
+
+交通费用：
+- 杭州 → 昆明：约 1600 元左右往返机票
+- 昆明 → 大理：145 元左右（约 2 小时）
+- 大理 → 丽江：64–72 元（约 2.5 小时）</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">数据来源：云南团建文档 · 2026</footer>
+</body>
+</html>
